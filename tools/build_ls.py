@@ -106,7 +106,7 @@ def build_products():
     for ma, nhom, cat, dong, ung_dung, tieu_chi in P:
         ten = f"{nhom} LS {dong} {ma}"
         slug = slugify(ten)
-        anh = f"ls-{slugify(ma)}.jpg"
+        anh = f"ls-{slugify(ma)}.svg"
         alt = f"{ten} chính hãng LS Electric"
         mo_ta = (f"{ten} dùng cho {ung_dung}. Thiết bị điện công nghiệp LS Electric "
                  f"bán theo mã hãng {ma}, tư vấn chọn đúng tải và báo giá tại Thành Đạt Electric, hotline {HOTLINE}.")
