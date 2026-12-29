@@ -9,7 +9,7 @@ import csv, json, os, re, unicodedata
 from PIL import Image, ImageDraw, ImageFont
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HOTLINE = "0986474671"
+HOTLINE = "0919931213"
 NGAY = "2026-12-29"
 URL_HANG = "https://www.ls-electric.com/"
 

@@ -15,7 +15,7 @@ Cloudflare CNAME `ls` và R2 trên tài khoản thanhdatledtdl@gmail.com.
   `data/danh_muc.csv` (12 danh mục), `data/kho_anh.csv`, `data/config.csv`
   — dữ liệu import vào Sheet (tab SAN_PHAM/BAI_VIET/DANH_MUC/Kho_Anh/CONFIG).
 - `images/` — 50 ảnh thẻ sản phẩm WebP 900x900 dưới 200KB, nướng dải
-  THÀNH ĐẠT ELECTRIC · 0986474671.
+  THÀNH ĐẠT ELECTRIC · 0919931213.
 - `apps-script/Code.gs` — menu "Đẩy web LS" trong Sheet (Kiểm tra dữ liệu /
   Đẩy web lên GitHub / Xuất sitemap) + API Web App có APP_PIN, token trong
   Script Properties.
