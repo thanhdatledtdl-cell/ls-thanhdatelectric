@@ -1,0 +1,13 @@
+Slug,Ten_danh_muc,Mo_ta,Thu_tu,Trang_thai
+mcb,"MCB LS BKN, BKH","Aptomat tép MCB LS dòng BKN, BKH bảo vệ quá tải, ngắn mạch cho tủ điện công nghiệp và dân dụng.",1,Dang
+elcb,"ELCB chống rò LS RKN, RKP","Aptomat chống rò ELCB LS dòng RKN, RKP bảo vệ người và chống cháy do rò điện.",2,Dang
+mccb,"MCCB LS Susol ABN, ABS, ABE","Aptomat khối MCCB LS Susol ABN, ABS, ABE cho tủ tổng, tủ phân phối nhà xưởng.",3,Dang
+acb,ACB LS Susol,"Máy cắt không khí ACB LS Susol cho tủ MSB dòng lớn, bảo vệ chọn lọc hệ thống điện nhà máy.",4,Dang
+contactor,Contactor LS Metasol MC,Khởi động từ contactor LS Metasol MC-9b đến MC-100a điều khiển động cơ và tải công nghiệp.,5,Dang
+relay-nhiet,Relay nhiệt LS MT,"Relay nhiệt LS dòng MT bảo vệ quá tải cho động cơ, lắp kèm contactor Metasol.",6,Dang
+bien-tan,"Biến tần LS iG5A, iS7, G100, S100, H100, M100","Biến tần LS iG5A, iS7, G100, S100, H100, M100 điều khiển tốc độ động cơ, tiết kiệm điện.",7,Dang
+plc,"PLC LS XGB XBM, XBC","PLC LS XGB dòng XBM, XBC cho tự động hóa máy, băng tải, tủ điều khiển nhà xưởng.",8,Dang
+hmi,Màn hình HMI LS iXP,"Màn hình cảm ứng HMI LS iXP giám sát, vận hành máy và dây chuyền sản xuất.",9,Dang
+servo,Servo LS L7,"Servo drive và động cơ servo LS dòng L7 cho máy đóng gói, CNC, tự động hóa chính xác.",10,Dang
+bao-ve-dong-co,Relay bảo vệ động cơ LS GMP,"Relay bảo vệ động cơ LS GMP giám sát quá tải, mất pha, kẹt rô-to cho động cơ công nghiệp.",11,Dang
+phu-kien,"Phụ kiện LS cho MCCB, contactor","Tiếp điểm phụ, cuộn cắt phụ kiện LS lắp kèm MCCB Susol và contactor Metasol.",12,Dang

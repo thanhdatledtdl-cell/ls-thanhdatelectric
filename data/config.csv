@@ -1,0 +1,15 @@
+Khoa,Gia_tri
+DOMAIN,ls.thanhdatelectric.com
+BRAND,LS Electric
+HOTLINE,0986474671
+EMAIL_CHU,thanhdatledtdl@gmail.com
+SHEET_DB_NAME,WEB_LS_THANHDATELECTRIC_DB
+SHEET_DB_ID,
+GITHUB_OWNER,thanhdatledtdl-cell
+GITHUB_REPO_NAME,ls-thanhdatelectric
+GITHUB_REPO,thanhdatledtdl-cell/ls-thanhdatelectric
+GITHUB_BRANCH,main
+GITHUB_PAGES_URL,https://thanhdatledtdl-cell.github.io/ls-thanhdatelectric/
+R2_BUCKET,tdl-images
+R2_PREFIX,kho-anh-tdl/ls-thanhdatelectric/
+R2_PUBLIC_BASE,
